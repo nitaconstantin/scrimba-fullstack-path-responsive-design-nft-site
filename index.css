@@ -99,13 +99,30 @@ header,
     color: whitesmoke;
 }
 
+/*
+  Challenge:
+   1. Google "how to set the maximum width of an element"  
+   2. Apply a maximum width of 800px to .container
+*/
+
 .container {
     width: 90%;
+    max-width: 800px;
     margin: 0 auto;
 }
 
+/*
+  Challenge:
+   1. Apply a maximum width to .main-image
+   2. Make the image slightly narrower than 
+     its container and center it on the page 
+*/
+
 .main-image {
     width: 100%;
+    max-width: 640px;
+    display: block;
+    margin: 0 auto;
     margin-bottom: 32px;
 }
 
