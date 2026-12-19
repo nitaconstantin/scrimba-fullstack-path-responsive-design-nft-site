@@ -6,24 +6,33 @@ body {
 
 /* ----- TYPOGRAPHY ----- */
 
+
+
 h1, 
 h3 {
     margin: 0;
 }
 
+/*
+  Challenge:
+   - Convert the font-size values of the
+     h1, h2, h3 and .subheading class from px to em
+*/
+
+
 h1 {
     color: whitesmoke;
-    font-size: 36px;
+    font-size: 2.25em;
 }
 
 h2 {
     color: #451c7a;
-    font-size: 28px;
+    font-size: 1.75em;
     margin-top: 0;
 }
 
 h3 {
-    font-size: 20px;
+    font-size: 1.25em;
 }
 
 p {
@@ -32,7 +41,7 @@ p {
 
 .subheading {
     display: block;
-    font-size: 20px;
+    font-size: 0.566em;
     color: #d0aaff;
 }
 
@@ -99,11 +108,7 @@ header,
     color: whitesmoke;
 }
 
-/*
-  Challenge:
-   1. Google "how to set the maximum width of an element"  
-   2. Apply a maximum width of 800px to .container
-*/
+
 
 .container {
     width: 90%;
@@ -111,12 +116,7 @@ header,
     margin: 0 auto;
 }
 
-/*
-  Challenge:
-   1. Apply a maximum width to .main-image
-   2. Make the image slightly narrower than 
-     its container and center it on the page 
-*/
+
 
 .main-image {
     width: 100%;
@@ -131,12 +131,7 @@ header,
     justify-content: space-between;
 }
 
-/*
-  Challenge:
-    - Make each .feature-image fluid using a percentage
-    - The images should display proportionally on the same line, 
-      each taking up about half of the space
-*/
+
 
 .feature-image {
     width: 48%;
