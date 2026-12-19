@@ -61,12 +61,21 @@ a:active {
     color: #d4b44c;
 }
 
+/*
+  Challenge:
+   1. Convert the padding value of .btn from px to em
+   2. Space buttons both horizontally and vertically using margins and em units
+   3. Convert the font-size of .btn from px to em
+*/
+
 .btn {
-    font-size: 18px;
+    font-size: 1.125em; /* 18/16 = 1.125 */
     font-weight: 500;
     text-decoration: none;
     display: inline-block;
-    padding: 10px 20px;
+    padding: 0.5em 1em;
+    margin-right: 0.5em;
+    margin-bottom: 1em;
     border-radius: 4.6px;
 }
 
@@ -93,10 +102,15 @@ a:active {
 
 /* ----- LAYOUT ----- */
 
+/*
+  Challenge:
+   1. Convert the padding of header, section, and footer from px to em
+   2. Convert the bottom-margin of .main-image from px to em
+*/
 header, 
 section, 
 footer {
-    padding: 46px 0;
+    padding: 2.875em 0;
 }
 
 header, 
@@ -123,7 +137,7 @@ header,
     max-width: 640px;
     display: block;
     margin: 0 auto;
-    margin-bottom: 32px;
+    margin-bottom: 2em;
 }
 
 .section-two-image-container {
